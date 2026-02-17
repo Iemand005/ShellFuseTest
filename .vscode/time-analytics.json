@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "project": {
+    "totalFocusTime": 0,
+    "totalActiveTime": 6592
+  },
+  "files": {
+    ".gitignore": {
+      "pending": 6592,
+      "focus": 26432
+    }
+  }
+}

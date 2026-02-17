@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DirectUI/DirectUI/DirectUI.vcxproj" />
+  <Project Path="DirectUI/DUser/DUser.vcxproj" />
+  <Project Path="ShellFuseTest/ShellFuseTest.vcxproj" />
+</Solution>
